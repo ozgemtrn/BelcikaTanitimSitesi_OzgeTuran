@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim & Kayıt – Belçika</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVİGASYON -->
+    <nav class="navbar">
+      <div class="nav-logo">🇧🇪 BELÇİKANZİİA</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="kultur.html">Kültür & Tarih</a></li>
+        <li><a href="sehirler.html">Şehirler</a></li>
+        <li><a href="iletisim.html" class="active">İletişim & Kayıt</a></li>
+      </ul>
+    </nav>
+
+    <!-- SAYFA BAŞLIĞI -->
+    <section class="page-hero">
+      <h1>İletişmek & Kayıtlanmak</h1>
+      <p>Sende Belçikanzi ol veya bize ulaş</p>
+    </section>
+
+    <!--  İki sütun – form sol, bilgiler sağ  -->
+    <section class="contact-section">
+      <!-- SOL: FORM -->
+      <div class="form-wrapper">
+        <h2>Mentaline güveniyorsan -> Haber Bültenine Kayıt Ol</h2>
+        <p class="form-desc">
+          Belçika hakkında güncel haberler, etkinlikler ve seyahat ipuçları için
+          bültenimize abone ol.
+        </p>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ad">Ad *</label>
+              <input
+                type="text"
+                id="ad"
+                name="ad"
+                placeholder="Adınız"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="soyad">Soyad *</label>
+              <input
+                type="text"
+                id="soyad"
+                name="soyad"
+                placeholder="Soyadınız"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-posta Adresi *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ornek@email.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="ilgi">İlgi Alanı</label>
+            <select id="ilgi" name="ilgi">
+              <option value="">Seçiniz...</option>
+              <option value="tarih">Tarih & Kültür</option>
+              <option value="yemek">Yemek & İçecek</option>
+              <option value="seyahat">Seyahat İpuçları</option>
+              <option value="etkinlik">Etkinlikler</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mesaj">Mesajınız (İsteğe bağlı)</label>
+            <textarea
+              id="mesaj"
+              name="mesaj"
+              placeholder="Bize bir şey sormak ister misiniz?"
+              rows="4"
+            ></textarea>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" required />
+              <span>Gizlilik politikasını okudum ve kabul ediyorum *</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary form-btn">
+            Kayıt Ol & Gönder
+          </button>
+
+          <div id="success-msg" class="success-msg" style="display: none">
+            ✅ Teşekkürler! Kaydınız alındı. Yakında haberler sizi bulacak!
+          </div>
+        </form>
+      </div>
+
+      <!-- SAĞ: İLETİŞİM BİLGİLERİ -->
+      <div class="contact-info">
+        <h2>Bize Ulaşın</h2>
+
+        <div class="info-card">
+          <span class="info-icon">📍</span>
+          <div>
+            <h4>Adres</h4>
+            <p>Rue de la Loi 200<br />1049 Brüksel, Belçika</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">📞</span>
+          <div>
+            <h4>Telefon</h4>
+            <p>+32 2 555 00 00</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">✉️</span>
+          <div>
+            <h4>E-posta</h4>
+            <p>info@belgika-tanitim.be</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">🕐</span>
+          <div>
+            <h4>Çalışma Saatleri</h4>
+            <p>Pazartesi – Cuma: 09:00 – 18:00<br />Cumartesi: 10:00 – 14:00</p>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-btn">🐦 Twitter</a>
+          <a href="#" class="social-btn">📘 Facebook</a>
+          <a href="#" class="social-btn">📸 Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>
+        © 2024 Belçika Tanıtım Sitesi &nbsp;|&nbsp;
+        <a href="iletisim.html">İletişim & Kayıt</a>
+      </p>
+    </footer>
+
+    <script>
+      function handleSubmit(e) {
+        e.preventDefault();
+        document.getElementById("success-msg").style.display = "block";
+        e.target.reset();
+      }
+    </script>
+  </body>
+</html>

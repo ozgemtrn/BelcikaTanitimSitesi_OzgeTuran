@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belçika - Keşfet,Hisset,Yaşat :)</title>
+    <!-- dısarıdan font ekleme gorevı tamamlanacak -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navıgasyon gorevı tamamlanacak-->
+    <nav class="navbar">
+      <div class="nav-logo">🇧🇪 BELÇİKANZİİİ</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active"> ANA SAFİYE</a></li>
+        <li><a href="kultur.html"> Kültür </a></li>
+        <li><a href="sehirler.html">Şehirler</a></li>
+        <li><a href="iletisim.html">İletişebiliriz</a></li>
+      </ul>
+    </nav>
+    <!-- layout 1 tek sutun tam ekran hero (flex column ,center)-->
+    <section>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-label">Avrupa'nın CİĞERİ</p>
+        <h1 class="hero-title">Belçika'yı <br />KEŞFO</h1>
+        <p class="hero-sub">Gotik kiliselerden.. Çikolataya</p>
+        <a href="kultur.html" class="btn-primary">Keşfette start ver knks</a>
+      </div>
+
+      <div class="hero-map">
+        <img
+          src="belcika-harita.png"
+          alt="Belçika Haritası"
+          class="hero-map-img"
+        />
+      </div>
+    </section>
+
+    <!--layout 2: 3 kart yan yana flexrow , space-between-->
+    <section class="feature">
+      <h2 class="section-title">WHY belçika?</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <span class="feat icon">🍫</span>
+          <h3>Çikolata</h3>
+          <p>
+            Dünyaca ünlüdür çikolatası Brüksele gitmek size nasip olursa ikolata
+            dükkanları sizi büyüleyecek.
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feat-icon">🏰</span>
+          <h3>Tarihi Miras</h3>
+          <p>
+            Belçiko kürtürel ve tarihi mırası cok zengo bır ulkesdır ozellıkle
+            ortaçağ kaleleri ve gotik mimarisiiyle tanınır ve tarih severler
+            için UNESCO tarafından tecilli eşsiz bir yerdir.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feat-icon">🍺</span>
+          <h3>Bira</h3>
+          <p>
+            tavsiye etmem sağlığa zararlı ama Belçika bira cenneti 500 den fazla
+            bira çeşidiyle dünyanın bira kültür merkezidir.özellikle Trappist
+            biralarıyla ünlüdür.Deneyip kafaya gelirseniz bize ulaşmayın knks.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ıkı sutun yan yana metın sol gorsel sağ-->
+    <section class="about-section">
+      <div class="about-text">
+        <span class="section-label">Hakkında</span>
+        <p>
+          Belçika, yüzölçümüyle küçük ama kültürel zenginliğiyle devasa bir
+          ülkedir. Üç resmi dili (Flamanca, Fransızca, Almanca), Avrupa
+          Birliği'nin başkenti Brüksel'e ev sahipliği yapması ve dünyanın en iyi
+          mutfaklarından birine sahip olmasıyla benzersizdir
+        </p>
+        <p>
+          Kuzeyinde Flaman bölgesi, güneyinde Valon bölgesi ile farklı kültürel
+          kimlikler aynı çatı altında buluşur. Bu çeşitlilik, Belçika'yı
+          keşfetmenin her seferinde yeni bir deneyim sunduğu anlamına gelir.
+        </p>
+        <a href="sehirler.html" class="btn-secondary">Şehirleri keşfo</a>
+      </div>
+
+      <div class="about-visual">
+        <div class="visual-box">
+          <div class="stat-item">
+            <span class="stat-num">11M+</span>
+            <span class="stat-desc">Nufüs</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">3 </span>
+            <span class="stat-desc">Resmi dil</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">500+</span>
+            <span class="stat-desc">Bira Çeşitleri</span>
+          </div>
+          <!--
+           burada 3 lu sekıldeyken 3. tum satırı kaplıyor ya ızgara 2*2 
+           normalde 4 lu yapmayı gosterebılırım
+          <div class="stat-item">
+            <span class="stat-num">1830</span>
+            <span class="stat-desc">Bağımsızlık Yılı</span>
+          </div>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        &copy; 2024 Belçika Keşfo Rehberi. Tüm hakları saklıdır.
+        <a href="iletisim.html"> İletişim & Kayıt</a>
+      </p>
+    </footer>
+  </body>
+</html>
